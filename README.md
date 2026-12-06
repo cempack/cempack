@@ -1,56 +1,19 @@
-<h1 align="center">Hi 👋, I'm cempack</h1>
-<h3 align="center">Student and developer from France 🇫🇷</h3>
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/paros-05-eclipse-dark.svg">
+  <img alt="Elliot Moreau — cempack" src="assets/paros-05-eclipse-light.svg" width="100%">
+</picture>
+</div>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-  <a href="https://twitter.com/cempack_" target="_blank" rel="noreferrer">
-    <img
-      src="https://raw.githubusercontent.com/twbs/icons/main/icons/twitter-x.svg"
-      alt="Twitter / X"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://mastodon.social/@cempack" target="_blank" rel="noreferrer">
-    <img
-      src="https://raw.githubusercontent.com/twbs/icons/main/icons/mastodon.svg"
-      alt="Mastodon"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://medium.com/@cempack" target="_blank" rel="noreferrer">
-    <img
-      src="https://raw.githubusercontent.com/twbs/icons/main/icons/medium.svg"
-      alt="Medium"
-      width="40"
-      height="40"
-    />
-  </a>
-</p>
+<br>
 
-<h3 align="left">Favorite Languages and Tools:</h3>
-<p align="left">
-  <a href="https://www.docker.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/>
-  </a>
-  <a href="https://flutter.dev" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/>
-  </a>
-  <a href="https://golang.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40"/>
-  </a>
-  <a href="https://www.linux.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/>
-  </a>
-  <a href="https://svelte.dev" target="_blank" rel="noreferrer">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/Svelte_Logo.svg" alt="svelte" width="40" height="40"/>
-  </a>
-</p>
+<table>
+<tr><td><a href="https://github.com/cempack/facteur"><b>facteur</b></a></td><td>Proton Mail, Pass, Drive and Calendar as an MCP server</td><td align="right"><sub>TypeScript</sub></td></tr>
+<tr><td><a href="https://github.com/cempack/lethe"><b>lethe</b></a></td><td>Tails in a sealed, amnesic VM. Made for journalists</td><td align="right"><sub>Python</sub></td></tr>
+<tr><td><a href="https://github.com/cempack/2026_1584_Stratus"><b>stratus</b></a></td><td>Live air traffic on a 3D globe</td><td align="right"><sub>JavaScript</sub></td></tr>
+<tr><td><a href="https://github.com/cempack/flarespeed"><b>flarespeed</b></a></td><td>Terminal speed test against Cloudflare</td><td align="right"><sub>C</sub></td></tr>
+<tr><td><a href="https://github.com/cempack/epi"><b>epi</b></a></td><td>Keeps an Epitech folder in order</td><td align="right"><sub>Go</sub></td></tr>
+<tr><td><a href="https://github.com/cempack/archloom"><b>archloom</b></a></td><td>Arch packaging workbench: DEB, RPM, Flatpak</td><td align="right"><sub>Python</sub></td></tr>
+</table>
 
-<h3 align="left">Support:</h3>
-<p>
-  <a href="https://www.buymeacoffee.com/cempack" target="_blank" rel="noreferrer">
-    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="cempack" />
-  </a>
-</p>
+<p align="center"><sub><a href="https://elliotmoreau.fr">elliotmoreau.fr</a> &nbsp;·&nbsp; <a href="https://x.com/cempack_">x.com/cempack_</a> &nbsp;·&nbsp; <a href="https://mastodon.social/@cempack">mastodon</a></sub></p>
