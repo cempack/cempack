@@ -1,7 +1,7 @@
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/paros-05-eclipse-dark.svg">
-  <img alt="Elliot Moreau — cempack" src="assets/paros-05-eclipse-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/eclipse-4efde90-dark.svg">
+  <img alt="Elliot Moreau — cempack" src="assets/eclipse-4efde90-light.svg" width="100%">
 </picture>
 </div>
 
